@@ -1,0 +1,16 @@
+{
+  "joinHosts": {},
+  "officeHours": {
+    "id": "office-hours",
+    "title": "CMDash monthly office hour",
+    "description": "An open hour with the people who build CMDash. Bring a control, a framework question, an integration that will not connect or a rollout you are stuck on. No registration form and no sales pitch.",
+    "durationMin": 60,
+    "recurrence": {
+      "weekOfMonth": 2,
+      "weekday": 2,
+      "hourUtc": 17,
+      "minuteUtc": 0
+    }
+  },
+  "webinars": []
+}
