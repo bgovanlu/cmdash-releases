@@ -6,6 +6,7 @@
     "posts/cmmc-change-control-3.4.3-3.4.4-evidence.md",
     "posts/nist-ir-8547-start-with-a-cryptographic-inventory.md",
     "posts/offboarding-evidence-when-someone-leaves.md",
-    "posts/rto-mtd-when-a-system-recovers-too-late.md"
+    "posts/rto-mtd-when-a-system-recovers-too-late.md",
+    "posts/tabletop-exercise-test-the-incident-response-plan.md"
   ]
 }
